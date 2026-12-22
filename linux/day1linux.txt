@@ -1,0 +1,81 @@
+pwd
+  253  clear
+  254  pwd
+  255  ls
+  256  cd /project
+  257  cd project
+  258  ls
+  259  cd ..
+  260  rm -r gitrepos
+  261  mkdir linx
+  262  ls
+  263  rm linx
+  264  rm -r linx
+  265  ls
+  266  mkdir linux
+  267  cd linux
+  268  touch linux1.txt linux2.txt
+  269  rm linux2.txt
+  270  ls
+  271  cp -r linux/linux1.txt
+  272  cp linux1.txt linux
+  273  ls
+  274  cp linux2.txt linux
+  275  ls -la
+  276  cp linux1.txt linux/
+  277  rm -r linux
+  278  ls
+  279  rm linux1.txt
+  280  ls
+  281  cd ..
+  282  ls
+  283  rm -r linux
+  284  ls
+  285  mkdir linux
+  286  ls
+  287  clear
+  288  cd linux
+  289  touch file{1..10}.txt
+  290  ls
+  291  cd ..
+  292  mkdir linux1
+  293  cd linux1
+  294  touch project{1..10}.txt
+  295  cd ..
+  296  cp file1.txt linux1
+  297  cd linux1
+  298  ls
+  299  cd ..
+  300  mv project1.txt linux
+  301  mv project1.txt linux/
+  302  mv project1.txt linux
+  303  cd linux1
+  304  mv project1.txt linux
+  305  cd ..
+  306  cd linux
+  307  ls
+  308  cd ..
+  309  cd linux1
+  310  ls
+  311  cd ..
+  312  mv project1.txt linux
+  313  rm -r linux
+  314  rm -r linux1
+  315  ls
+  316  cd product
+  317  touch day1linux.txt
+  318  vi day1linux.txt
+  319  cat day1linux.txt
+  320  less day1linux.txt
+  321  head -f day1linux.txt
+  322  head day1linux.txt
+  323  head -n day1linux.txt
+  324  head -n 2 day1linux.txt
+  325  tail -n 3 day1linux.txt
+  326  tree
+  327  sudo yum install tree -y
+  328  tree --version
+  329  tree
+  330  clear
+  331  history
+
