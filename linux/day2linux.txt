@@ -1,0 +1,45 @@
+pwd
+  333  ls
+  334  mkdir day2linux
+  335  cd day2linux
+  336  touch practicefile{1..5}.txt
+  337  ls
+  338  cp practicefile1.txt practicefile2.txt
+  339  cd practicefile.txt
+  340  cd practicefile2.txt
+  341  ls
+  342  tree
+  343  mv practicefile1.txt practicefile2.txt
+  344  ls
+  345  cd ..
+  346  cat day1linux.txt
+  347  vi day1linux.txt
+  348  cat day1linux.txt
+  349  tail -n 2 day1.linux.txt
+  350  tail -n 2 day1linux.txt
+  351  head -n 2 day1linux.txt
+  352  less day1linux.txt
+  353  date
+  354  whoami
+  355  find /vagrant -name "day1linux.txt"
+  356  pwd
+  357  find /home -name "day1linux.txt"
+  358  which python3
+  359  which java
+  360  which git
+  361  locate day1linux.txt
+  362  file day1linux.txtx
+  363  file day1linux.txt
+  364  clear
+  365  ln -s day1linux.txt shortcut.txt
+  366  ls 
+  367  ls -l
+  368  cat day1linux.txt
+  369  echo "few more hours for christmas" >> day1linux.txt
+  370  cat day1linux.txt
+  371  nano day1linux.txt
+  372  ls -l
+  373  chmod 700 day1linux.txt
+  374  ls -l
+  375  clear
+  376  history
