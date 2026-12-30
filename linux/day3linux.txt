@@ -1,0 +1,57 @@
+377  exit
+  378  pwd
+  379  ls
+  380  ls -la
+  381  cat day1linux.txt
+  382  vi day1linux.txt
+  383  tail -n 2 day1linux.txt
+  384  head -n 2 day1linux.txt
+  385  tree
+  386  touch finalproject{1..10}.txt
+  387  ls
+  388  date 
+  389  history 
+  390  clear
+  391  echo "i am happy today" >> day1linux.txt
+  392  cat day1linux.txt
+  393  ls
+  394  chmod 755 finalproject1.txt
+  395  ls -la
+  396  chmod 777 finalproject1.txt
+  397  ls -la
+  398  clear
+  399  chmod g-w finalproject1.txt
+  400  ls -la
+  401  sudo adduser jeba
+  402  id jeba
+  403  sudo userdel jeba
+  404  id jeba
+  405  sudo useradd jeba
+  406  id jeba
+  407  sudo useradd vinoth
+  408  id vinoth
+  409  sudo userdel -r vinoth
+  410  is vinoth
+  411  sudo useradd vinoth
+  412  id vinoth
+  413  sudo groupadd developers
+  414  groups
+  415  getent group developers
+  416  sudo usermod -aG developers vinoth
+  417  getent group developers
+  418  id jeba
+  419  sudo userdel -r jeba
+  420  getent group 
+  421  clear
+  422  sudo groupadd devops 
+  423  sudo usermod -aG devops jeba
+  424  sudo useradd jeba
+  425  sudo usermod -aG devops jeba
+  426  getent groups
+  427  getent group
+  428  ls -l
+  429  sudo chown jeba devops
+  430  sudo chown jeba devops.txt
+  431  sudo chown jeba finalproject1.txt
+  432  ls -l
+  433  history
